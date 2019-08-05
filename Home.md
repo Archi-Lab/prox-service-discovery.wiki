@@ -1,6 +1,6 @@
 # Service Discovery
 
-Dieser Service ist Teil von dem System [Prox](https://github.com/Archi-Lab/prox-backlog).
+Dieser Service ist Teil von dem System [Prox](https://github.com/Archi-Lab/prox-documentation/wiki).
 
 
 
